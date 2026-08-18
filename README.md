@@ -1,53 +1,100 @@
 # Hand Controller & Virtual Mouse
 
-A simple Python project that uses your webcam and pure hand-tracking algorithms (MediaPipe & OpenCV) to control your computer with hand gestures!
+A computer vision project that turns your webcam into an interactive controller using real-time hand tracking powered by **MediaPipe** and **OpenCV**. Control your mouse cursor, click & drag, play Dino runner games, and switch modes seamlessly with hand gestures!
 
 ---
 
-##  Features
+## 📌 Features
 
-- 🖱️ **Virtual Mouse (Hover)**: Move your mouse cursor smoothly across the screen by raising your **Index finger + Thumb** (keeping the other 3 fingers closed).
-- 🤏 **Click & Drag**: Fold your **Thumb** inward while keeping your Index finger raised to click and drag items.
-- ✋ **Release / Drop**: Re-open your **Thumb** to release the click (Drop) and resume hovering.
-- 🦖 **Dino Game / Space Mode**: Close your hand into a **Fist** to press the Spacebar (jump in Chrome Dino runner).
-- 🤟 **Mode Switching**: Make the **Spider-Man hand sign** (🤟) or press `M` on your keyboard to switch between Mouse and Space modes.
+- 🖱️ **Virtual Mouse (Hover)**: Move your cursor smoothly across your screen by raising your **Index finger + Thumb** (with other 3 fingers folded).
+- 🤏 **Click & Drag**: Fold your **Thumb** inward while keeping your Index finger up to hold/drag items.
+- ✋ **Release / Drop**: Re-open your **Thumb** to release the click and return to smooth hovering.
+- 🦖 **Dino Game / Space Mode**: Make a **Fist** to trigger Spacebar (jump in Chrome Dino runner game).
+- 🤟 **Mode Switching**: Make the **Spider-Man sign** (🤟) or press `M` on your keyboard to toggle between Mouse Mode and Space Mode.
+- ⌨️ **Easy Exit**: Press `Q` or `ESC` anytime to close the application.
 
 ---
 
-##  How to Run
+## 🚀 Getting Started (Step-by-Step Guide)
 
-1. **Install requirements**:
-   ```bash
-   pip install -r requirements.txt
-   ```
+Follow these simple steps to clone, set up, and run the project locally on your machine:
 
-2. **Start the program**:
-   ```bash
-   python main.py
-   ```
+### 1️⃣ Clone the Repository
+Clone the project repository to your local computer:
+```bash
+git clone https://github.com/m-elramsesy/Hand-Controller.git
+```
+
+### 2️⃣ Navigate into the Project Folder
+Move into the cloned project directory:
+```bash
+cd Hand-Controller
+```
+
+*(Optional) Create and activate a virtual environment:*
+```bash
+# Windows
+python -m venv venv
+venv\Scripts\activate
+
+# macOS / Linux
+python3 -m venv venv
+source venv/bin/activate
+```
+
+### 3️⃣ Install Requirements
+Install all necessary Python dependencies:
+```bash
+pip install -r requirements.txt
+```
+
+### 4️⃣ Run the Application
+Start the main program and your webcam feed:
+```bash
+python main.py
+```
 
 ---
 
 ## ✋ Hand Gestures Guide
 
 ### 🖱️ 1. Mouse Mode
-- **Move Cursor (Hover)**: Raise **Index finger + Thumb** (Middle, Ring, Pinky folded).
-- **Click & Drag (Hold)**: Fold **Thumb** inward while keeping your Index finger up.
-- **Release (Drop)**: Open your **Thumb** back up.
+| Gesture | Action | Description |
+| :--- | :--- | :--- |
+| **Index + Thumb Up** | **Move Cursor (Hover)** | Move mouse cursor around the screen |
+| **Fold Thumb Inward** | **Click & Drag (Hold)** | Press and hold left mouse button for dragging |
+| **Open Thumb** | **Release (Drop)** | Release left mouse button |
 
-### 🦖 2. Space Mode (Chrome Dino Runner)
-- **Jump**: Close your hand into a **Fist**.
-- **Ready**: Open your hand.
+### 🦖 2. Space Mode (Chrome Dino Game)
+| Gesture | Action | Description |
+| :--- | :--- | :--- |
+| **Fist (All fingers folded)** | **Jump / Spacebar** | Triggers Space key press |
+| **Open Hand** | **Ready** | Releases Space key |
 
-### 🔄 3. General Controls
-- **Switch Mode**: Spider-Man sign (🤟) or press `M`.
-- **Exit**: Press `Q` or `ESC` on your keyboard.
+### 🔄 3. General Shortcuts & Gestures
+| Gesture / Key | Action |
+| :--- | :--- |
+| **🤟 Spider-Man Sign** or **`M` Key** | Switch between Mouse Mode & Space Mode |
+| **`Q` Key** or **`ESC` Key** | Exit the program |
 
 ---
 
-## 📁 Project Files
+## 📁 Project Structure
 
-- `main.py` - Main application orchestrator and webcam feed.
-- `mouse_controller.py` - Virtual mouse cursor movement and Click & Drag logic.
-- `space_controller.py` - Spacebar triggering logic for games.
-- `requirements.txt` - Required Python packages (`opencv-python`, `mediapipe`, `pynput`).
+```text
+Hand-Controller/
+├── main.py               # Main application entry point & webcam loop
+├── mouse_controller.py   # Cursor movement, smoothing & click/drag logic
+├── space_controller.py   # Spacebar triggering logic for Dino runner
+├── requirements.txt      # Required dependencies (opencv-python, mediapipe, pynput)
+└── README.md             # Project documentation & instructions
+```
+
+---
+
+## 🛠️ Built With
+
+- **Python 3**
+- **[OpenCV](https://opencv.org/)** - Real-time computer vision & webcam feed processing
+- **[MediaPipe](https://google.github.io/mediapipe/)** - High-fidelity hand landmark detection
+- **[pynput](https://pynput.readthedocs.io/)** - Cross-platform mouse & keyboard control

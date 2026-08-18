@@ -1,10 +1,10 @@
-# 🤖 AI Hand Controller & Virtual Mouse
+# Hand Controller & Virtual Mouse
 
 A simple Python project that uses your webcam and pure hand-tracking algorithms (MediaPipe & OpenCV) to control your computer with hand gestures!
 
 ---
 
-## 📌 Features
+##  Features
 
 - 🖱️ **Virtual Mouse (Hover)**: Move your mouse cursor smoothly across the screen by raising your **Index finger + Thumb** (keeping the other 3 fingers closed).
 - 🤏 **Click & Drag**: Fold your **Thumb** inward while keeping your Index finger raised to click and drag items.
@@ -14,7 +14,7 @@ A simple Python project that uses your webcam and pure hand-tracking algorithms 
 
 ---
 
-## 🚀 How to Run
+##  How to Run
 
 1. **Install requirements**:
    ```bash
